@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إرسال جماعي</string>
+    <string name="title">الإرسال الجماعي SMS</string>
+    <string name="subtitle">اكتب الأرقام (رقم في كل سطر) ونص الرسالة. كل حملة بحد أقصى 100 رسالة.</string>
+
+    <string name="numbers_hint">الأرقام — رقم في كل سطر</string>
+    <string name="country_hint">رمز الدولة</string>
+    <string name="delay_hint">الفاصل بين الرسائل (ثواني)</string>
+    <string name="message_hint">نص الرسالة</string>
+
+    <string name="count_fmt">الأرقام الصحيحة: %1$d من %2$d</string>
+    <string name="over_limit">⚠ يوجد %1$d رقم زائد عن الحد؛ ستشمل الحملة أول %2$d رقم فقط.</string>
+    <string name="invalid_count">أرقام غير صالحة تم تجاهلها: %1$d</string>
+    <string name="duplicate_count">أرقام مكررة تم تجاهلها: %1$d</string>
+    <string name="msg_info">الأحرف: %1$d • الأجزاء لكل رسالة: %2$d • إجمالي الأجزاء: %3$d</string>
+
+    <string name="btn_send">ابدأ الحملة</string>
+    <string name="btn_stop">إيقاف</string>
+    <string name="btn_clear">مسح الأرقام</string>
+
+    <string name="progress_fmt">تم %1$d من %2$d • ناجحة: %3$d • فاشلة: %4$d</string>
+
+    <string name="confirm_title">تأكيد الإرسال</string>
+    <string name="confirm_msg">سيتم إرسال الرسالة إلى %1$d رقم. هل تريد البدء؟</string>
+    <string name="start">ابدأ</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="err_no_numbers">لا توجد أرقام صحيحة</string>
+    <string name="err_no_message">اكتب نص الرسالة أولًا</string>
+    <string name="perm_denied">يجب السماح بصلاحية إرسال الرسائل حتى يعمل التطبيق</string>
+
+    <string name="err_unknown">خطأ غير معروف</string>
+    <string name="err_timeout">لم يصل تأكيد من الشبكة</string>
+    <string name="err_generic">فشل عام</string>
+    <string name="err_no_service">لا توجد تغطية</string>
+    <string name="err_radio_off">وضع الطيران مفعّل</string>
+    <string name="err_null_pdu">خطأ في بيانات الرسالة</string>
+    <string name="err_code">خطأ (%1$d)</string>
+
+    <string name="channel_name">حملات الإرسال</string>
+    <string name="notif_title">حملة SMS جارية</string>
+    <string name="notif_progress">تم %1$d من %2$d</string>
+    <string name="notif_done_title">انتهت الحملة</string>
+    <string name="notif_done_text">ناجحة: %1$d • فاشلة: %2$d</string>
+
+    <string name="log_done">— انتهت الحملة</string>
+    <string name="log_stopped">— تم إيقاف الحملة</string>
+</resources>
